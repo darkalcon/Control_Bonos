@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Capa_Precentacion.Clases
+{
+    public class Bono_Conocimiento
+    {
+        public int IdColaborador { get; set; }
+        public string Nombre { get; set; } = "";
+        public int PuntosExamen { get; set; }
+        public int Puntos { get; set; }
+    }
+}
